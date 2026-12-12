@@ -39,7 +39,7 @@ I tied connection to the two greatest commandments (Matthew 22:37–39). There, 
 
 ## 2002–2003: the first cycle
 
-For about a year, three men met in a home on Saturday mornings. Each morning paired causal diagrams of Scripture with experiential prayer. The approach was tested before it was offered more widely. My onboarding note of December 2002 says I had held five or six sessions with several men "to test this approach out, to refine," and that it was ready to go to production. In January 2003 a published invitation offered it to others. It drew no one.
+For about a year, three men met in a home on Saturday mornings. Each morning paired causal diagrams of Scripture with experiential prayer. The approach was tested before it was offered more widely. My onboarding note of December 2002 says I had held five or six sessions with several men "to test this approach out, to refine," and that it was ready to go to production. In January 2003 a published invitation offered it to others. It drew no more men.
 
 Twenty-three years later, a school club built on the same work also drew no one. Both times the zero was treated as data.
 
