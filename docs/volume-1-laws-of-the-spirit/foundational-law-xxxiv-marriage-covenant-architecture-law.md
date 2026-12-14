@@ -88,7 +88,7 @@ The same pattern holds, in its own measure, in the other covenant pairs above. A
 
 ***Mirror:*** *The covenant space goes wrong in two directions. One is control: treating the other's heart as one's own to fix, using prayer or headship as leverage, diagnosing the other, pressing work on them they have not chosen. The other is abdication: leaving the shared space untended, so that whatever comes against it meets no resistance, and giving up the charge of Eph. 5:27 because the restraint makes it hard. Both fail the charge of Eph. 5:25–29. The way back from either is the same: return to one's own heart first, then to tending the "us," and leave the other's heart to the other and to God.*
 
-***Certainty: Reasonably Inferred.*** *That marriage makes the two one, and that the husband is charged to love, nourish, and cherish it, is Clearly Taught. That this charge is authority over the shared space rather than over the other's heart, exercised self-first, in readiness, and in prayer, is drawn from those texts and from the founder's own long practice. It is offered for the Council's counsel (October 2026), not yet tested.*
+***Certainty: Reasonably Inferred.*** *That marriage makes the two one, and that the husband is charged to love, nourish, and cherish it, is Clearly Taught. That this charge is authority over the shared space rather than over the other's heart, exercised self-first, in readiness, and in prayer, is drawn from those texts and from the founder's own long practice. It was confirmed by the Council on 25 October 2026, and is not yet tested in practice.*
 
 ## Why This Is a Foundational Law
 
