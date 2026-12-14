@@ -891,7 +891,7 @@ The visible idolatry of one generation transmits to the next through the implici
 
 **P4/GII · FL.XXI (Foundational) — [Household Formation Law](../volume-1-laws-of-the-spirit/foundational-law-xxi-the-household-formation-law.md) (V), Clearly Taught**
 
-*Attributes: Layer Operation · Scale-range 2 – 12 · Operator P*
+*Attributes: Layer Operation · Scale-range 2 – generation · Operator P*
 
 The God-ward direction of the generational-transmission dynamic operates by deliberate teaching and household formation, with the household's deliberate articulation of God's character, deeds, and address to the children as the operational form of the multigenerational transmission of God-ward orientation. The Shema's deliberate-teaching prescription (Deut. 6:4–9) and the Abrahamic commission's household-and-children-after-Him formulation (Gen. 18:19) name the canonical OT articulations.
 
