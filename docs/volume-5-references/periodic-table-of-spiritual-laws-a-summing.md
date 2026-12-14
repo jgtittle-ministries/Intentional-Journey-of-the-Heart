@@ -875,7 +875,7 @@ Some polity-structure — the leader-follower-and-peer arrangements, the offices
 
 **P4/GI · FL.XIX (Foundational) — [Spirit Anointing Transmission Law](../volume-1-laws-of-the-spirit/foundational-law-xix-the-spirit-anointing-transmission-law.md) (V), Reasonably Inferred**
 
-*Attributes: Layer Operation · Scale-range 2 – 12 · Operator S+P*
+*Attributes: Layer Operation · Scale-range 2 – generation · Operator S+P*
 
 The Spirit's anointing operates as a transmissible reality across generations through deliberate impartation and proximity-based formation. Canonical instances: Elijah-Elisha (2 Kings 2); Paul-Timothy (2 Tim. 1:6); the apostolic-and-presbyteral laying-on-of-hands tradition (1 Tim. 4:14; 5:22).
 
