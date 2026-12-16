@@ -15,7 +15,7 @@ volume: 2
 
 Two questions sit under everything that follows. The first is Jesus' word to Nicodemus: "Are you the teacher of Israel and yet you do not understand these things?" (John 3:10). He expected a teacher to understand how the Spirit works. The second was my own. Why were my prayers so ineffective? I had been taught to say, "You never know what God will do." I came to see that saying as making excuses for God.
 
-A friend asked a third question that has stayed with me: where is the training plan for new Christians? The Four Connects, and everything built on them, are one long attempt at an answer.
+A friend asked a third question that has stayed with me: where is the training plan for this life? The Four Connects, and everything built on them, are one long attempt at an answer.
 
 ## 2002: the Laws of the Spirit
 
