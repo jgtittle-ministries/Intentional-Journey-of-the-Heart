@@ -148,7 +148,7 @@ Laws that articulate the operational cause-and-effect mechanisms by which the pa
 
 Laws that articulate diagnostic-recognition mechanisms — the structural features that identify the participant's current state and the formation work each state needs.
 
-**Vol 2 | Exp. 1 | Diagnostic** [Clearly Taught] Requires: Vol 1 Exp. 1 | The four soil types in the parable of the sower describe four conditions of the human heart, not four categories of people; most hearts contain all four conditions simultaneously in different regions. *(Relocated from P3/GV to P1/GII as the structurally-correct individual-scale heart-level diagnostic position.)*
+**Vol 2 | Exp. 1 | Diagnostic** [Clearly Taught] Requires: Vol 1 Exp. 1 | The four soil types in the parable of the sower describe four conditions of the human heart, not just four categories of people; most hearts contain all four conditions simultaneously in different regions. *(Relocated from P3/GV to P1/GII as the structurally-correct individual-scale heart-level diagnostic position.)*
 
 ## D: Tool-Application Laws
 
