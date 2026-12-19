@@ -48,7 +48,7 @@ Practices used or adapted in the work.
 | Acronym | Stands for | What it is |
 |---|---|---|
 | **GRH** | Grief Recovery Handbook | The grief-completion process (the Loss Graph, completion letters). |
-| **TPM** | Transformation Prayer Ministry | Spirit-led inner-healing prayer at the originating memory. |
+| **TPM** | Transformation Prayer Ministry | Prayer that asks the Holy Spirit to show the truth about a false belief tied to a memory. |
 | **PIES** | Physical, Intellectual, Emotional, Spiritual | A four-quadrant communication-and-clearing model (Vol 5, B17). |
 | **PROAPT** | Pray, Read, Observe, Apply, Pray, Tell | The core six-step scripture-engagement practice ("Heart Bible Study"). |
 | **MKP** | ManKind Project | A men's-work organization; source of the A1 clearing method. |
