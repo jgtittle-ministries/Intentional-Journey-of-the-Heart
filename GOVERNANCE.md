@@ -2,7 +2,7 @@
 
 *The governance rule of the Intentional Journey of the Heart, adopted by the Council of Stewards on 6 September 2026*
 
-**Status: in force.** Proposed to the Council as a draft dated 6 September 2026, heard and approved at the Council's second meeting that day (present: Barry Boyle, Dave Smith, John Tittle), and applied to the repository on John's word on 7 September 2026. The record is the first entry of the [Council Log](docs/volume-6-governance/council-log.md). The draft exactly as the Council saw it is [here](https://github.com/jgtittle-ministries/Intentional-Journey-of-the-Heart-dev/blob/9286a6e/_implementation-notes/council-meeting-2026-09-06/draft-governance-for-a-quiet-season.md).
+**Status: in force.** Proposed to the Council as a draft dated 6 September 2026, heard and approved at the Council's second meeting that day (present: Barry Boyle, Dave Smith, John Tittle), and applied to the repository on John's word on 7 September 2026. The record is the first entry of the [Council Log](docs/volume-6-governance/council-log.md). The draft exactly as the Council saw it is kept in the private working repository and is available on request.
 
 ---
 

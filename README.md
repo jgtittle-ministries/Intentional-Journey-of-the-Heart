@@ -19,8 +19,8 @@ the natural sciences map the physical world.
 This repository is the published home of the volumes, their source documents,
 and the companion materials. The site is served by GitHub Pages straight from
 this repository: a static reader at the repository root renders the Markdown
-under `docs/` in the browser. Work in progress lives in the [development
-repository](https://github.com/jgtittle-ministries/Intentional-Journey-of-the-Heart-dev)
+under `docs/` in the browser. Work in progress lives in the private development
+repository
 and reaches this one only by a deliberate mirror on the author's word.
 
 ## Repository Layout
